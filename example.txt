@@ -3,3 +3,4 @@ It encourages collaboration, automation, and monitoring CI/CD pipelines automate
 and deploying applications. Continuous Integration ensures that code changes are integrated regularly and tested automatically. 
 Continuous Deployment goes a step further, deploying tested changes directly to production, 
 reducing manual effort and speeding up delivery.to achieve faster releases and more reliable software.
+Devops future is good in it industry
