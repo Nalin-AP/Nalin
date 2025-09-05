@@ -1,0 +1,5 @@
+DevOps is not just a set of tools, but a cultural shift that bridges the gap between development and operations. 
+It encourages collaboration, automation, and monitoring CI/CD pipelines automate the process of building, testing, 
+and deploying applications. Continuous Integration ensures that code changes are integrated regularly and tested automatically. 
+Continuous Deployment goes a step further, deploying tested changes directly to production, 
+reducing manual effort and speeding up delivery.to achieve faster releases and more reliable software.
